@@ -7,11 +7,14 @@
 <h1 align="center">Achiral</h1>
 
 <p align="center">
-  Infrastructure for business memories.
+  Multiplayer memory for teams of people and agents: who can see what,
+  which fact is current, and where it came from.
 </p>
 
 <p align="center">
   <a href="https://achiral.ai">Website</a>
+  &middot; <a href="https://achiral.ai/pricing">Pricing</a>
+  &middot; <a href="https://achiral.ai/memory-api">Memory API</a>
   &middot; <a href="https://achiral.ai/careers">Careers</a>
   &middot; <a href="https://discord.gg/eJYv86cEJ">Discord</a>
   &middot; <a href="https://bsky.app/profile/achiral.ai">Bluesky</a>
@@ -23,6 +26,18 @@
 </p>
 
 ---
+
+## What Achiral does
+
+Achiral AI keeps one memory for a whole team, shared by the people on it and the agents they run.
+
+- **Who can see what.** Memories are scoped to a person, a team or an agent, so private memory stays private.
+- **Which fact is current.** When a fact is corrected, the new version replaces the old one, and the old one is kept on record.
+- **Where it came from.** Each memory keeps its provenance: the conversation, document or tool it came from.
+
+Developers reach the same memory through [`@achiral/chiro`](https://www.npmjs.com/package/@achiral/chiro), the TypeScript SDK for the Memory API, or through the hosted MCP server at `mcp.achiral.ai` from Claude, Cursor and other MCP clients.
+
+Founder is free for teams of 1–2. Team is $30 per seat per month for seats 1–10, with lower rates for later seats. See [achiral.ai/pricing](https://achiral.ai/pricing).
 
 ## Open Source
 
