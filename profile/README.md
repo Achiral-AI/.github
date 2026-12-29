@@ -39,6 +39,8 @@ Developers reach the same memory through [`@achiral/chiro`](https://www.npmjs.co
 
 Founder is free for teams of 1–2. Team is $30 per seat per month for seats 1–10, with lower rates for later seats. See [achiral.ai/pricing](https://achiral.ai/pricing).
 
+Achiral's product code has 74.1% line coverage from 14,903 passing unit tests, as of December 29, 2026.
+
 ## Open Source
 
 Start here if you want to inspect what we build in public.
